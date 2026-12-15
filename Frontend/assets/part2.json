@@ -1,0 +1,362 @@
+[
+  {
+    "id": "HSE-8",
+    "domain": "Relationships",
+    "subset": "Supervisor support",
+    "wording": "I am given supportive feedback on the work I do",
+    "format": "F",
+    "reverse": false
+  },
+  {
+    "id": "HSE-23",
+    "domain": "Relationships",
+    "subset": "Supervisor support",
+    "wording": "I can rely on my line manager to help me out with a work problem",
+    "format": "A",
+    "reverse": false
+  },
+  {
+    "id": "HSE-29",
+    "domain": "Relationships",
+    "subset": "Supervisor support",
+    "wording": "I can talk to my line manager about something that has upset or annoyed me about work",
+    "format": "A",
+    "reverse": false
+  },
+  {
+    "id": "HSE-33",
+    "domain": "Relationships",
+    "subset": "Supervisor support",
+    "wording": "I am supported through emotionally demanding work",
+    "format": "A",
+    "reverse": false
+  },
+  {
+    "id": "HSE-35",
+    "domain": "Relationships",
+    "subset": "Supervisor support",
+    "wording": "My line manager encourages me at work",
+    "format": "A",
+    "reverse": false
+  },
+  {
+    "id": "HSE-7",
+    "domain": "Relationships",
+    "subset": "Colleague support",
+    "wording": "If work gets difficult, my colleagues will help me",
+    "format": "F",
+    "reverse": false
+  },
+  {
+    "id": "HSE-24",
+    "domain": "Relationships",
+    "subset": "Colleague support",
+    "wording": "I get help and support I need from colleagues",
+    "format": "A",
+    "reverse": false
+  },
+  {
+    "id": "HSE-27",
+    "domain": "Relationships",
+    "subset": "Colleague support",
+    "wording": "I receive the respect at work I deserve from my colleagues",
+    "format": "A",
+    "reverse": false
+  },
+  {
+    "id": "HSE-31",
+    "domain": "Relationships",
+    "subset": "Colleague support",
+    "wording": "My colleagues are willing to listen to my work-related problems",
+    "format": "A",
+    "reverse": false
+  },
+  {
+    "id": "HSE-5",
+    "domain": "Relationships",
+    "subset": "Conflict and bullying",
+    "wording": "I am subject to personal harassment in the form of unkind words or behaviour",
+    "format": "F",
+    "reverse": true
+  },
+  {
+    "id": "HSE-14",
+    "domain": "Relationships",
+    "subset": "Conflict and bullying",
+    "wording": "There is friction or anger between colleagues",
+    "format": "F",
+    "reverse": true
+  },
+  {
+    "id": "HSE-21",
+    "domain": "Relationships",
+    "subset": "Conflict and bullying",
+    "wording": "I am subject to bullying at work",
+    "format": "F",
+    "reverse": true
+  },
+  {
+    "id": "HSE-34",
+    "domain": "Relationships",
+    "subset": "Conflict and bullying",
+    "wording": "Relationships at work are strained",
+    "format": "A",
+    "reverse": true
+  },
+  {
+    "id": "ERI-7",
+    "domain": "Relationships",
+    "subset": "Fairness and respect",
+    "wording": "I receive the respect I deserve from my superiors.",
+    "format": "A",
+    "reverse": false
+  },
+  {
+    "id": "ERI-9",
+    "domain": "Relationships",
+    "subset": "Fairness and respect",
+    "wording": "I experience adequate support in difficult situations.",
+    "format": "A",
+    "reverse": false
+  },
+  {
+    "id": "ERI-10",
+    "domain": "Relationships",
+    "subset": "Fairness and respect",
+    "wording": "I am treated unfairly at work.",
+    "format": "A",
+    "reverse": true
+  },
+  {
+    "id": "HSE-3",
+    "domain": "Work tasks",
+    "subset": "Workload and time pressure",
+    "wording": "Different groups at work demand things from me that are hard to combine",
+    "format": "F",
+    "reverse": true
+  },
+  {
+    "id": "HSE-6",
+    "domain": "Work tasks",
+    "subset": "Workload and time pressure",
+    "wording": "I have unachievable deadlines",
+    "format": "F",
+    "reverse": true
+  },
+  {
+    "id": "HSE-9",
+    "domain": "Work tasks",
+    "subset": "Workload and time pressure",
+    "wording": "I have to work very intensively",
+    "format": "F",
+    "reverse": true
+  },
+  {
+    "id": "HSE-12",
+    "domain": "Work tasks",
+    "subset": "Workload and time pressure",
+    "wording": "I have to neglect some tasks because I have too much to do",
+    "format": "F",
+    "reverse": true
+  },
+  {
+    "id": "HSE-16",
+    "domain": "Work tasks",
+    "subset": "Workload and time pressure",
+    "wording": "I am unable to take sufficient breaks",
+    "format": "F",
+    "reverse": true
+  },
+  {
+    "id": "HSE-18",
+    "domain": "Work tasks",
+    "subset": "Workload and time pressure",
+    "wording": "I am pressured to work long hours",
+    "format": "F",
+    "reverse": true
+  },
+  {
+    "id": "HSE-20",
+    "domain": "Work tasks",
+    "subset": "Workload and time pressure",
+    "wording": "I have to work very fast",
+    "format": "F",
+    "reverse": true
+  },
+  {
+    "id": "HSE-22",
+    "domain": "Work tasks",
+    "subset": "Workload and time pressure",
+    "wording": "I have unrealistic time pressures",
+    "format": "F",
+    "reverse": true
+  },
+  {
+    "id": "HSE-1",
+    "domain": "Work tasks",
+    "subset": "Role clarity",
+    "wording": "I am clear what is expected of me at work",
+    "format": "F",
+    "reverse": false
+  },
+  {
+    "id": "HSE-4",
+    "domain": "Work tasks",
+    "subset": "Role clarity",
+    "wording": "I know how to go about getting my job done",
+    "format": "F",
+    "reverse": false
+  },
+  {
+    "id": "HSE-11",
+    "domain": "Work tasks",
+    "subset": "Role clarity",
+    "wording": "I am clear what my duties and responsibilities are",
+    "format": "F",
+    "reverse": false
+  },
+  {
+    "id": "HSE-13",
+    "domain": "Work tasks",
+    "subset": "Role clarity",
+    "wording": "I am clear about the goals and objectives for my department",
+    "format": "F",
+    "reverse": false
+  },
+  {
+    "id": "HSE-17",
+    "domain": "Work tasks",
+    "subset": "Role clarity",
+    "wording": "I understand how my work fits into the overall aim of the organisation",
+    "format": "F",
+    "reverse": false
+  },
+  {
+    "id": "HSE-2",
+    "domain": "Work tasks",
+    "subset": "Control over my work",
+    "wording": "I can decide when to take a break",
+    "format": "F",
+    "reverse": false
+  },
+  {
+    "id": "HSE-10",
+    "domain": "Work tasks",
+    "subset": "Control over my work",
+    "wording": "I have a say in my own work speed",
+    "format": "F",
+    "reverse": false
+  },
+  {
+    "id": "HSE-15",
+    "domain": "Work tasks",
+    "subset": "Control over my work",
+    "wording": "I have a choice in deciding how I do my work",
+    "format": "F",
+    "reverse": false
+  },
+  {
+    "id": "HSE-19",
+    "domain": "Work tasks",
+    "subset": "Control over my work",
+    "wording": "I have a choice in deciding what I do at work",
+    "format": "F",
+    "reverse": false
+  },
+  {
+    "id": "HSE-25",
+    "domain": "Work tasks",
+    "subset": "Control over my work",
+    "wording": "I have some say over the way I work",
+    "format": "A",
+    "reverse": false
+  },
+  {
+    "id": "HSE-30",
+    "domain": "Work tasks",
+    "subset": "Control over my work",
+    "wording": "My working time can be flexible",
+    "format": "A",
+    "reverse": false
+  },
+  {
+    "id": "HSE-26",
+    "domain": "Organization",
+    "subset": "Change at work",
+    "wording": "I have sufficient opportunities to question managers about change at work",
+    "format": "A",
+    "reverse": false
+  },
+  {
+    "id": "HSE-28",
+    "domain": "Organization",
+    "subset": "Change at work",
+    "wording": "Staff are always consulted about change at work",
+    "format": "A",
+    "reverse": false
+  },
+  {
+    "id": "HSE-32",
+    "domain": "Organization",
+    "subset": "Change at work",
+    "wording": "When changes are made at work, I am clear how they will work out in practice",
+    "format": "A",
+    "reverse": false
+  },
+  {
+    "id": "ERI-15",
+    "domain": "Organization",
+    "subset": "Rewards and recognition",
+    "wording": "Considering all my efforts and achievements, I receive the respect and prestige I deserve at work.",
+    "format": "A",
+    "reverse": false
+  },
+  {
+    "id": "ERI-11",
+    "domain": "Organization",
+    "subset": "Rewards and recognition",
+    "wording": "My job promotion prospects are poor.",
+    "format": "A",
+    "reverse": true
+  },
+  {
+    "id": "ERI-14",
+    "domain": "Organization",
+    "subset": "Rewards and recognition",
+    "wording": "My current occupational position adequately reflects my education and training.",
+    "format": "A",
+    "reverse": false
+  },
+  {
+    "id": "ERI-16",
+    "domain": "Organization",
+    "subset": "Rewards and recognition",
+    "wording": "Considering all my efforts and achievements, my work prospects are adequate.",
+    "format": "A",
+    "reverse": false
+  },
+  {
+    "id": "ERI-17",
+    "domain": "Organization",
+    "subset": "Rewards and recognition",
+    "wording": "Considering all my efforts and achievements, my salary/income is adequate.",
+    "format": "A",
+    "reverse": false
+  },
+  {
+    "id": "ERI-12",
+    "domain": "Organization",
+    "subset": "Job security",
+    "wording": "I have experienced or I expect to experience an undesirable change in my work situation.",
+    "format": "A",
+    "reverse": true
+  },
+  {
+    "id": "ERI-13",
+    "domain": "Organization",
+    "subset": "Job security",
+    "wording": "My job security is poor.",
+    "format": "A",
+    "reverse": true
+  }
+]
