@@ -1,0 +1,226 @@
+[
+  {
+    "id": "PSS-2",
+    "area": "General stress",
+    "domain": null,
+    "role": "screener",
+    "wording": "In the last month, how often have you felt that you were unable to control the important things in your life?",
+    "format": "pss"
+  },
+  {
+    "id": "PSS-4",
+    "area": "General stress",
+    "domain": null,
+    "role": "screener",
+    "wording": "In the last month, how often have you felt confident about your ability to handle your personal problems?",
+    "format": "pss"
+  },
+  {
+    "id": "PSS-5",
+    "area": "General stress",
+    "domain": null,
+    "role": "screener",
+    "wording": "In the last month, how often have you felt that things were going your way?",
+    "format": "pss"
+  },
+  {
+    "id": "PSS-10",
+    "area": "General stress",
+    "domain": null,
+    "role": "screener",
+    "wording": "In the last month, how often have you felt difficulties were piling up so high that you could not overcome them?",
+    "format": "pss"
+  },
+  {
+    "id": "DIR-S",
+    "area": "Organization direction",
+    "domain": "Organization",
+    "role": "screener",
+    "wording": "The organization lacks direction and purpose.",
+    "format": "work"
+  },
+  {
+    "id": "DIR-1",
+    "area": "Organization direction",
+    "domain": "Organization",
+    "role": "follow-up",
+    "wording": "People do not understand the organization's mission and goals.",
+    "format": "work"
+  },
+  {
+    "id": "DIR-2",
+    "area": "Organization direction",
+    "domain": "Organization",
+    "role": "follow-up",
+    "wording": "The organization's strategy is not well understood.",
+    "format": "work"
+  },
+  {
+    "id": "DIR-3",
+    "area": "Organization direction",
+    "domain": "Organization",
+    "role": "follow-up",
+    "wording": "General policies initiated by management prevent good performance.",
+    "format": "work"
+  },
+  {
+    "id": "RUL-S",
+    "area": "Rules and control",
+    "domain": "Work tasks",
+    "role": "screener",
+    "wording": "A person at my level has little control over the work.",
+    "format": "work"
+  },
+  {
+    "id": "RUL-1",
+    "area": "Rules and control",
+    "domain": "Work tasks",
+    "role": "follow-up",
+    "wording": "The way reports are submitted between superiors and subordinates makes me feel pressured.",
+    "format": "work"
+  },
+  {
+    "id": "RUL-2",
+    "area": "Rules and control",
+    "domain": "Work tasks",
+    "role": "follow-up",
+    "wording": "The formal structure involves too much paperwork.",
+    "format": "work"
+  },
+  {
+    "id": "RUL-3",
+    "area": "Rules and control",
+    "domain": "Work tasks",
+    "role": "follow-up",
+    "wording": "The chain of command is not respected.",
+    "format": "work"
+  },
+  {
+    "id": "OWN-S",
+    "area": "Own work area",
+    "domain": "Organization",
+    "role": "screener",
+    "wording": "I am not in a position to control the activities in my work area.",
+    "format": "work"
+  },
+  {
+    "id": "OWN-1",
+    "area": "Own work area",
+    "domain": "Organization",
+    "role": "follow-up",
+    "wording": "No right to a private workspace.",
+    "format": "work"
+  },
+  {
+    "id": "OWN-2",
+    "area": "Own work area",
+    "domain": "Organization",
+    "role": "follow-up",
+    "wording": "I feel uncomfortable working with members of other work units.",
+    "format": "work"
+  },
+  {
+    "id": "TEC-S",
+    "area": "Tools and technology",
+    "domain": "Work tasks",
+    "role": "screener",
+    "wording": "The equipment available to carry out the work on time is limited.",
+    "format": "work"
+  },
+  {
+    "id": "TEC-1",
+    "area": "Tools and technology",
+    "domain": "Work tasks",
+    "role": "follow-up",
+    "wording": "Technical knowledge is not available to remain competitive.",
+    "format": "work"
+  },
+  {
+    "id": "SUP-S",
+    "area": "Supervisor",
+    "domain": "Relationships",
+    "role": "screener",
+    "wording": "My supervisor does not respect me.",
+    "format": "work"
+  },
+  {
+    "id": "SUP-1",
+    "area": "Supervisor",
+    "domain": "Relationships",
+    "role": "follow-up",
+    "wording": "My supervisor does not stand up for me in front of the bosses.",
+    "format": "work"
+  },
+  {
+    "id": "SUP-2",
+    "area": "Supervisor",
+    "domain": "Relationships",
+    "role": "follow-up",
+    "wording": "My supervisor does not care about my personal well-being.",
+    "format": "work"
+  },
+  {
+    "id": "SUP-3",
+    "area": "Supervisor",
+    "domain": "Relationships",
+    "role": "follow-up",
+    "wording": "My supervisor does not have confidence in my job performance.",
+    "format": "work"
+  },
+  {
+    "id": "TOG-S",
+    "area": "Team togetherness",
+    "domain": "Relationships",
+    "role": "screener",
+    "wording": "I am not part of a close-knit work group.",
+    "format": "work"
+  },
+  {
+    "id": "TOG-1",
+    "area": "Team togetherness",
+    "domain": "Relationships",
+    "role": "follow-up",
+    "wording": "My team does not enjoy status or prestige within the organization.",
+    "format": "work"
+  },
+  {
+    "id": "TOG-2",
+    "area": "Team togetherness",
+    "domain": "Relationships",
+    "role": "follow-up",
+    "wording": "My team is disorganized.",
+    "format": "work"
+  },
+  {
+    "id": "TOG-3",
+    "area": "Team togetherness",
+    "domain": "Relationships",
+    "role": "follow-up",
+    "wording": "My team puts too much pressure on me.",
+    "format": "work"
+  },
+  {
+    "id": "TSU-S",
+    "area": "Team support",
+    "domain": "Relationships",
+    "role": "screener",
+    "wording": "My team does not protect me from unfair work demands made by my bosses.",
+    "format": "work"
+  },
+  {
+    "id": "TSU-1",
+    "area": "Team support",
+    "domain": "Relationships",
+    "role": "follow-up",
+    "wording": "My team does not support my professional goals.",
+    "format": "work"
+  },
+  {
+    "id": "TSU-2",
+    "area": "Team support",
+    "domain": "Relationships",
+    "role": "follow-up",
+    "wording": "My team does not provide me with technical assistance when needed.",
+    "format": "work"
+  }
+]
